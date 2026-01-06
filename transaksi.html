@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transaksi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+    <h1>Aplikasi Simpan Pinjam</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="transaksi.html">Transaksi</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+<section>
+<h2>Transaksi</h2>
+<form id="formTransaksi">
+    <label>Nama Anggota</label>
+    <input type="text" id="nama">
+
+    <label>Jenis Transaksi</label>
+    <select id="jenis">
+        <option value="">Pilih</option>
+        <option>Simpan</option>
+        <option>Pinjam</option>
+    </select>
+
+    <label>Jumlah</label>
+    <input type="number" id="jumlah">
+
+    <button type="submit">Simpan</button>
+    <div class="error" id="error"></div>
+</form>
+</section>
+</main>
+
+<footer>
+<p>© 2026 Aplikasi Simpan Pinjam</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
